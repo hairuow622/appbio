@@ -71,3 +71,12 @@ week12/*
 !week12/README.md
 !week12/src/
 !week12/images/
+
+# Week 13 keeps the Makefile, README, R scripts, and the evaluation summaries.
+# The simulations are rebuilt by make all and make seeds.
+week13/results/*
+!week13/results/evaluation_seeds.csv
+!week13/results/seed84/
+week13/results/seed84/*
+!week13/results/seed84/evaluation.csv
+!week13/results/seed84/errors.csv
